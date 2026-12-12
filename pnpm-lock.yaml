@@ -176,8 +176,8 @@ importers:
   apps/web:
     dependencies:
       '@next/env':
-        specifier: 16.4.2
-        version: 16.4.2
+        specifier: 16.5.1
+        version: 16.5.1
       '@node-rs/argon2':
         specifier: ^2.2.2
         version: 2.2.2
@@ -1120,6 +1120,9 @@ packages:
 
   '@next/env@16.4.2':
     resolution: {integrity: sha512-nTUTFH7G5/J/fmpkjVLegOkqyKOP0CEsJcMsyO4UCYeN1su+YMW/MfaSErnJskL7XM+UDK6aTvslxsRCyya/sA==}
+
+  '@next/env@16.5.1':
+    resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
 
   '@next/swc-darwin-arm64@16.4.2':
     resolution: {integrity: sha512-ONkhFvZNFWlsEHOM/81AtxdyuJP2KRYKYR0JxPwvcu1AuPMMMgcL+wW2luldJvMtZwKtUxoSkCychW5wIeoYSw==}
@@ -3164,6 +3167,8 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@next/env@16.4.2': {}
+
+  '@next/env@16.5.1': {}
 
   '@next/swc-darwin-arm64@16.4.2':
     optional: true
